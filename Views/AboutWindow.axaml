@@ -46,7 +46,7 @@
                 Cursor="Hand"
                 Background="Transparent"
                 BorderThickness="0"
-                Foreground="Blue">
+                Foreground="{DynamicResource SystemControlHighlightAccentBrush}">
             <Button.Styles>
                 <Style Selector="Button:pointerover /template/ ContentPresenter">
                     <Setter Property="TextBlock.TextDecorations" Value="Underline"/>

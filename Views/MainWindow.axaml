@@ -35,7 +35,7 @@
         <Border DockPanel.Dock="Bottom" 
                 BorderBrush="Gray" 
                 BorderThickness="0,1,0,0" 
-                Background="#F5F5F5"
+                Background="{DynamicResource SystemControlBackgroundBaseLowBrush}"
                 Padding="8,4"
                 IsVisible="{Binding IsOperatingPage}">
             <Grid ColumnDefinitions="Auto,Auto,*,Auto">
